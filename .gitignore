@@ -1,0 +1,8 @@
+report.src.html
+*.src.html
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+.claude/
